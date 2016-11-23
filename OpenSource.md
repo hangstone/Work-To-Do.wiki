@@ -12,3 +12,9 @@
 
 * MFC Grid control 2.27
     [http://www.codeproject.com/Articles/8/MFC-Grid-control](http://www.codeproject.com/Articles/8/MFC-Grid-control)
+
+* A C++ Implementation of the Rijndael Encryption/Decryption method
+    [http://www.codeproject.com/Articles/1380/A-C-Implementation-of-the-Rijndael-Encryption-Decr](http://www.codeproject.com/Articles/1380/A-C-Implementation-of-the-Rijndael-Encryption-Decr)
+
+* Crypto++® Library
+    [https://www.cryptopp.com/](https://www.cryptopp.com/)
