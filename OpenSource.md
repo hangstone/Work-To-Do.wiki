@@ -9,3 +9,6 @@
 
 * CIni
     [http://www.codeproject.com/Articles/5401/CIni](http://www.codeproject.com/Articles/5401/CIni)
+
+* MFC Grid control 2.27
+    [http://www.codeproject.com/Articles/8/MFC-Grid-control](http://www.codeproject.com/Articles/8/MFC-Grid-control)
