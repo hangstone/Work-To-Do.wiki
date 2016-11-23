@@ -18,3 +18,6 @@
 
 * Crypto++® Library
     [https://www.cryptopp.com/](https://www.cryptopp.com/)
+
+* gSOAP Toolkit
+    [https://www.cs.fsu.edu/~engelen/soap.html](https://www.cs.fsu.edu/~engelen/soap.html)
