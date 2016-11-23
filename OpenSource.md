@@ -4,4 +4,8 @@
 * Win32 Thread Pool
     [http://www.codeproject.com/Articles/11976/Win-Thread-Pool](http://www.codeproject.com/Articles/11976/Win-Thread-Pool)
 
-* 
+* A set of ADO classes
+    [http://www.codeproject.com/Articles/1075/A-set-of-ADO-classes-version?msg=5088197#TheSample02](http://www.codeproject.com/Articles/1075/A-set-of-ADO-classes-version?msg=5088197#TheSample02)
+
+* CIni
+    [http://www.codeproject.com/Articles/5401/CIni](http://www.codeproject.com/Articles/5401/CIni)
